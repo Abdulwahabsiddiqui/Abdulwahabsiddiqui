@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Ai Automation n8n**
 
-- 📫 How to reach me **abdulwahabsiddiqui161@gmail.com**
+- 📫 How to reach me **abdulwahabsiddiqui55@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
